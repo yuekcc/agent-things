@@ -1,6 +1,6 @@
 ---
-name: take-it-easy
-description: YAGNI，想明白再动手。用户输入 /take-it-easy <topic> 时才启用
+name: yagni
+description: YAGNI，想明白再动手。用户输入 /yagni <topic> 时才启用
 ---
 
 # YAGNI

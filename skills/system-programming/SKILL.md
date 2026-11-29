@@ -1,16 +1,12 @@
 ---
-name: tigerstyle-systems
+name: system-programming
 description: >
-  TigerStyle systems-programming guidelines — adapted from TigerBeetle's TIGER_STYLE.md for
-  C, Odin, and other explicit systems languages. Use this skill whenever the user is writing,
+  TigerBeetle system programming guidelines. Use this skill whenever the user is writing,
   reviewing, or refactoring C or Odin code, asking about assertions, error handling, memory
-  layout, naming conventions, code style, loop safety, or API design in a systems language.
-  Also trigger on "review this C code", "is this Odin idiomatic", "how should I structure this
-  struct", "how do I handle this error", or any pasted C/Odin snippet. Consult this skill first
-  even if the user does not mention style explicitly.
+  layout, naming conventions, code style, loop safety, or API design in a system language.
 ---
 
-# TigerStyle: Systems Programming Guidelines (C, Odin, and Friends)
+# System Programming Guidelines (C, Odin, and Friends)
 
 Adapted from TigerBeetle's [TIGER_STYLE.md](https://github.com/tigerbeetle/tigerbeetle/blob/main/docs/TIGER_STYLE.md).
 Design goal priority: **Safety > Performance > Developer Experience**.

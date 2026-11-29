@@ -30,6 +30,14 @@ STALE_SKILLS=(
   show-me
   create-prd
   big-pics-little-words
+  status
+  retro
+  clean-room
+  take-it-easy
+  zig-tiger-style
+  codebase-design
+  improve-codebase-architecture
+  web-design-guidelines
 )
 
 expand() {
