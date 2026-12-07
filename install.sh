@@ -38,6 +38,7 @@ STALE_SKILLS=(
   codebase-design
   improve-codebase-architecture
   web-design-guidelines
+  implement-spec
 )
 
 expand() {

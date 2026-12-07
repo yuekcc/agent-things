@@ -6,10 +6,11 @@
 - [playwright-cli](https://github.com/microsoft/playwright-cli/releases/tag/v0.1.15)
 - [code-simplifier](https://github.com/euxx/claude-skills-for-copilot/blob/main/skills/code-simplifier/SKILL.md)
 - [claude-plugins-official](https://github.com/anthropics/claude-plugins-official)
+- [humanizer-zh](https://github.com/bd-dxg/skills/blob/main/humanizer-zh/SKILL.md)（译自 [blader/humanizer](https://github.com/blader/humanizer)）
 
 ## 索引
 
-41 个 skill，按用途分组。「手动」表示 `disable-model-invocation: true`，只能由用户显式调用（如 `/recap`），不会自动触发。
+42 个 skill，按用途分组。「手动」表示 `disable-model-invocation: true`，只能由用户显式调用（如 `/recap`），不会自动触发。
 
 ### 需求与规划
 
@@ -23,8 +24,7 @@
 | [facts](skills/facts/SKILL.md) | 用平实语言向工程师交代一件事的关键事实与影响 | 手动 |
 | [to-spec](skills/to-spec/SKILL.md) | 把当前对话综合成 spec，发布到 issue tracker | 手动 |
 | [to-tickets](skills/to-tickets/SKILL.md) | 把计划/spec 拆成带阻塞关系的 tracer-bullet 任务单 | 手动 |
-| [implement](skills/implement/SKILL.md) | 按 spec 或任务单实现 | 手动 |
-| [implement-spec](skills/implement-spec/SKILL.md) | 实现 `/to-spec` 与 `/to-tickets` 的产物 | 手动 |
+| [implement](skills/implement/SKILL.md) | 按 spec 实现 | 手动 |
 | [prototype](skills/prototype/SKILL.md) | 写一次性原型，验证状态模型、逻辑或 UI 方向 | |
 | [yagni](skills/yagni/SKILL.md) | YAGNI，想明白再动手，用户输入 `/yagni <topic>` 时才启用 | |
 
@@ -33,11 +33,13 @@
 | Skill | 说明 | |
 | --- | --- | --- |
 | [code-review](skills/code-review/SKILL.md) | 从固定点起审查改动：一边对规范，一边对 spec，并行跑后并列汇报 | |
-| [codebase-design](skills/codebase-design/SKILL.md) | 深模块设计与接口改进的共同词汇 | |
-| [improve-codebase-architecture](skills/improve-codebase-architecture/SKILL.md) | 扫描代码库的深化机会，出一份 HTML 报告再逐个追问 | 手动 |
+| [ponytail-review](skills/ponytail-review/SKILL.md) | 审查一次改动：逻辑、安全、负载、测试、性能、每行是否必要，读相关代码不只读 diff | |
+| [ponytail-audit](skills/ponytail-audit/SKILL.md) | 审计整个仓库：bug、安全隐患、负载风险、慢路径、可删可并的代码，只出排名报告不改代码 | |
 | [diagnosing-bugs](skills/diagnosing-bugs/SKILL.md) | 疑难 bug 与性能回归的诊断回路 | |
 | [tdd](skills/tdd/SKILL.md) | 测试先行，红-绿-重构，含集成测试 | |
 | [simplify](skills/simplify/SKILL.md) | 不改变行为的前提下简化代码 | |
+| [karpathy-guidelines](skills/karpathy-guidelines/SKILL.md) | 减少 LLM 常见编码错误的行为准则：先想再写、改动精准、暴露假设、定义可验证的成功标准 | |
+| [ponytail](skills/ponytail/SKILL.md) | 偷懒资深开发模式：最小改动解决问题，回复一读就懂，分 lite/full/ultra 三档 | |
 | [domain-modeling](skills/domain-modeling/SKILL.md) | 建立并打磨领域模型、GLOSSARY.md、ADR | |
 
 ### 开发流程
@@ -64,6 +66,7 @@
 | --- | --- | --- |
 | [officecli](skills/officecli/SKILL.md) | 用 CLI 创建、分析、校对和修改 Word、Excel、PPT 文档 | |
 | [technical-writing](skills/technical-writing/SKILL.md) | 分层写作标准：Diátaxis 结构、Google 风格、STE 指令规则、Global English | 手动 |
+| [humanizer-zh](skills/humanizer-zh/SKILL.md) | 去除文本中的 AI 生成痕迹，让文字更自然、更像人写的 | |
 | [typst](skills/typst/SKILL.md) | 创建、编辑、调试 Typst 文档与模板，含中文排版和 PDF/HTML 导出 | |
 | [writing-for-agents](skills/writing-for-agents/SKILL.md) | 写给 agent 看的文档：skill、AGENTS.md、CLAUDE.md | |
 
