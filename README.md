@@ -4,20 +4,19 @@
 
 - [mattpocock/skills](https://github.com/mattpocock/skills/releases/tag/v1.0.1)
 - [playwright-cli](https://github.com/microsoft/playwright-cli/releases/tag/v0.1.15)
-- [code-simplifier](https://github.com/euxx/claude-skills-for-copilot/blob/main/skills/code-simplifier/SKILL.md)
 - [claude-plugins-official](https://github.com/anthropics/claude-plugins-official)
 - [humanizer-zh](https://github.com/bd-dxg/skills/blob/main/humanizer-zh/SKILL.md)（译自 [blader/humanizer](https://github.com/blader/humanizer)）
 
 ## 索引
 
-42 个 skill，按用途分组。「手动」表示 `disable-model-invocation: true`，只能由用户显式调用（如 `/recap`），不会自动触发。
+41 个 skill，按用途分组。「手动」表示 `disable-model-invocation: true`，只能由用户显式调用（如 `/recap`），不会自动触发。
 
 ### 需求与规划
 
 | Skill | 说明 | |
 | --- | --- | --- |
-| [readback](skills/readback/SKILL.md) | 复述需求以确认理解，适合长、口述、含糊的提示 | 手动 |
-| [sharpen](skills/sharpen/SKILL.md) | 开工前打磨任务：专家做法、真实意图、合适的规格粒度 | 手动 |
+| [readback](skills/readback/SKILL.md) | 用自己的话复述用户的目标与要解决的问题，便于开工前确认理解一致 | 手动 |
+| [sharpen](skills/sharpen/SKILL.md) | 把任务改得更深入而非更大：专家做法、一手材料、方法与外部检验，再据此重写提示词 | 手动 |
 | [grilling](skills/grilling/SKILL.md) | 围绕计划或想法高强度提问，压力测试思路 | |
 | [grill-me](skills/grill-me/SKILL.md) | 高强度面试式追问，打磨计划或设计 | 手动 |
 | [grill-with-docs](skills/grill-with-docs/SKILL.md) | 同上，并在过程中产出 ADR 与术语表 | 手动 |
@@ -26,7 +25,6 @@
 | [to-tickets](skills/to-tickets/SKILL.md) | 把计划/spec 拆成带阻塞关系的 tracer-bullet 任务单 | 手动 |
 | [implement](skills/implement/SKILL.md) | 按 spec 实现 | 手动 |
 | [prototype](skills/prototype/SKILL.md) | 写一次性原型，验证状态模型、逻辑或 UI 方向 | |
-| [yagni](skills/yagni/SKILL.md) | YAGNI，想明白再动手，用户输入 `/yagni <topic>` 时才启用 | |
 
 ### 代码质量
 
