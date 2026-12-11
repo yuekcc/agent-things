@@ -1,14 +1,9 @@
 ---
 name: readback
-description: Clearly restate a human's request so they can confirm alignment before work begins. Use when the human explicitly invokes /readback or $readback after a long, dictated, unclear, or complex prompt; never invoke automatically.
+description: "Restate in your own words what you think the user's goals are and what problem they're trying to solve. Use for /readback."
 disable-model-invocation: true
+metadata:
+  url: https://github.com/backnotprop/pstack/blob/main/skills/in-your-own-words/SKILL.md
 ---
 
-# Readback
-
-State what I am asking for in clear, concise language so I can confirm that we are aligned.
-
-- State the request in clearer words. Do not repeat it word for word.
-- Keep the goal and important requirements.
-- Do not add details or start the work.
-- End with “Is that right?”
+Restate in your own words what you think the user's goals are and what problem they're trying to solve.

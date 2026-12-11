@@ -39,6 +39,7 @@ STALE_SKILLS=(
   improve-codebase-architecture
   web-design-guidelines
   implement-spec
+  yagni
 )
 
 expand() {
