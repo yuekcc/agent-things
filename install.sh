@@ -10,12 +10,19 @@ set -euo pipefail
 
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 SKILLS_SRC="$ROOT/skills"
+AGENTS_SRC="$ROOT/AGENTS.md"
 
 INSTALL_DIRS=(
   "~/.agents/skills"
   "~/.codebuddy/skills"
   "~/.workbuddy/skills"
   "~/.dsh/skills"
+)
+
+AGENTS_DIRS=(
+  "~/.agents"
+  "~/.pi/agent"
+  "~/.pig/agent"
 )
 
 # 手动配置的旧 skill 名称：即使源里还有，也强制清理（留空则仅按源清单自动清理）
@@ -40,6 +47,12 @@ STALE_SKILLS=(
   web-design-guidelines
   implement-spec
   yagni
+  shuorenhua
+  asd-ste100-zh
+  humanizer-zh
+  chrome-extensions
+  recap
+  prototype
 )
 
 expand() {
@@ -96,7 +109,18 @@ install() {
       echo "安装 $name -> $dir"
     done
   done
+  install_agents
   echo "安装完成！"
+}
+
+install_agents() {
+  local raw dir
+  for raw in "${AGENTS_DIRS[@]}"; do
+    dir="$(expand "$raw")"
+    mkdir -p "$dir"
+    cp "$AGENTS_SRC" "$dir/AGENTS.md"
+    echo "安装 AGENTS.md -> $dir"
+  done
 }
 
 cleanup() {
@@ -132,7 +156,7 @@ case "${1:-all}" in
   help | *)
     echo "用法: ./install.sh [install|cleanup|help]"
     echo "  无参数   先 cleanup 再 install（默认）"
-    echo "  install  只复制 skills/ 到 INSTALL_DIRS（先删除目标同名目录，再复制）"
+    echo "  install  复制 skills/ 到 INSTALL_DIRS（先删除目标同名目录，再复制），并复制 AGENTS.md 到 AGENTS_DIRS"
     echo "  cleanup  只删除安装目录里已过期的 skill"
     ;;
 esac
