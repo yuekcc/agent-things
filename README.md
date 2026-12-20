@@ -54,7 +54,7 @@
 
 | Skill | 说明 | 备注 |
 | --- | --- | --- |
-| [asd-ste100-zh](skills/asd-ste100-zh/SKILL.md) | 按 ASD-STE100 简化技术英语的规则写中文技术文字 | |
+| [stwr](skills/stwr/SKILL.md) | 按 ASD-STE100 受控语言规则写中文技术文字，附禁用词表 | |
 | [bro](skills/bro/SKILL.md) | 用大白话重述上一条消息，去掉术语 | 手动 |
 | [one-pager](skills/one-pager/SKILL.md) | 做一页 HTML：多图少字，用于分享或复盘 | 手动 |
 

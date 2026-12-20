@@ -110,3 +110,90 @@ PoC	block	可行性验证/概念验证	Proof of Concept；用户指定禁用
 逃生口	block	应急开关 / 备用出口	escape hatch；建筑消防本义不在此列
 心智模型	warn	理解方式 / 设计思路	mental model
 补强	warn	补充 / 完善	harden / strengthen
+# 受限用词（warn，对应 SKILL.md「受限用词」）：字面可匹配的词与短语
+利用	warn	用	use
+借助	warn	用	with the help of
+依托	warn	用	rely on
+为了能够	warn	为了	in order to be able to
+确保	warn	确认（严格模式）；宽松模式下选定一个，全篇只用它	ensure
+重要的是	warn	（删，直接说事实）	importantly
+关键在于	warn	（删，直接说事实）	the key lies in
+简单地	warn	（删）	simply
+轻松地	warn	（删）	easily
+无缝地	warn	（删）	seamlessly
+轻而易举地	warn	（删）	effortlessly
+健壮的	warn	（删，或者给出可测量的性质）	robust
+强大的	warn	（删，或者给出可测量的性质）	powerful
+全面的	warn	（删，或者给出可测量的性质）	comprehensive
+高性能的	warn	（删，或者给出可测量的性质）	high-performance
+功能特性	warn	功能	feature
+能力	warn	功能；说具体能力（如并发能力）时写明指标	functionality
+使你可以	warn	你可以	lets you
+允许你	warn	你可以	allows you
+旨在	warn	（删，直接说它做什么）	aims to
+致力于	warn	（删，直接说它做什么）	committed to
+促进	warn	帮助	promote
+助力	warn	使……成为可能	empower / help
+深入探讨	warn	阅读	explore in depth
+一探究竟	warn	检查	find out
+按需	warn	写明条件	on demand
+视情况而定	warn	写明条件	depends on the situation
+和/或	warn	选一个，或者写「X、Y 或两者」	and/or
+e.g.	warn	例如	for example
+i.e.	warn	也就是	that is
+etc.	warn	列出各项	and so on
+优雅地处理	warn	说清行为（如「重试三次，然后停止」）	gracefully handle
+开箱即用	warn	不用设置就能用	out of the box
+底层	warn	内部	underlying
+内部实现上	warn	内部	internally
+极快	warn	快（给出数字）	blazing fast
+业界领先	warn	（删，或给出对比数字）	industry-leading
+精简	warn	简化	streamline
+优化流程	warn	简化流程	optimize the process
+大量	warn	很多	a large number of
+众多	warn	很多	numerous
+解决了问题	warn	修正了这个故障	fixed the problem
+着手处理	warn	清除了这个错误	address / tackle
+进行检查	warn	检查	perform a check
+进行部署	warn	部署	perform a deployment
+进行优化	warn	优化	perform optimization
+予以支持	warn	支持	provide support
+予以删除	warn	删除	delete
+相关配置	warn	配置	relevant configuration
+相关人员	warn	人员（写明是谁）	relevant personnel
+一系列优化	warn	（列出优化项，或删）	a series of optimizations
+总的来说	warn	（删）	overall
+需要注意的是	warn	（删，或写「注意：」）	it should be noted that
+众所周知	warn	（删）	as is well known
+不言而喻	warn	（删）	goes without saying
+毫无疑问	warn	（删）	undoubtedly
+事实上	warn	（删，直接说事实）	in fact
+实际上	warn	（删，直接说事实）	actually
+显著提升	warn	（给数字，或删）	significantly improve
+大幅改善	warn	（给数字，或删）	greatly improve
+高效地	warn	（删，或给数字）	efficiently
+无缝集成	warn	（删，或说清「不用改配置」）	seamless integration
+无缝衔接	warn	（删，或说清「不用改配置」）	seamless connection
+对齐	warn	确认、统一（说清动作）	align；动词义，排版/布局本义不在此列
+沉淀	warn	保存、记录	settle；动词义，物理化学本义不在此列
+打法	warn	方法	playbook
+组合拳	warn	（删，列出措施）	combo
+最佳实践	warn	（删，或写明适用条件）	best practice
+值得一提的是	warn	（删）	it is worth mentioning
+顺便说一下	warn	（删）	by the way
+总之	warn	（删）	in short
+由此可见	warn	因此	thus
+考虑到	warn	因为 / 如果（按意思选）	considering
+鉴于	warn	因为 / 如果（按意思选）	given that
+第一时间	warn	立即	at the first opportunity
+尽快	warn	（给期限，或删）	as soon as possible
+尽量	warn	（删，说清条件）	as much as possible
+切勿	warn	不得	do not
+温馨提示	warn	注意：	kind reminder
+为您推荐	warn	推荐	recommended for you
+为您服务	warn	服务	at your service
+智能推荐	warn	按规则推荐（说清规则）	smart recommendation
+保姆级	warn	逐步说明	step-by-step
+手把手	warn	逐步说明	hand-holding
+干货	warn	（删）	useful content
+硬核	warn	（删）	hardcore
